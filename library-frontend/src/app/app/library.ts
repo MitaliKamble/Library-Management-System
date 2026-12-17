@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root'
 })
 export class Library {
-  private apiUrl = 'http://localhost:8000/api';
+  private apiUrl = 'https://library-management-system-br00.onrender.com/api';
 
   constructor(private http: HttpClient) {}
 
